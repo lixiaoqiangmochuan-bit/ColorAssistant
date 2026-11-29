@@ -20,11 +20,7 @@ ColorAssistant is a simple and convenient color palette plugin designed to impro
 - Eto.Forms
 - Visual Studio
 
-## Installation
 
-The plugin is currently under development.
-
-A compiled `.rhp` release and installation instructions will be provided when available.
 
 ## Project Status
 
